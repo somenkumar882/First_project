@@ -1,0 +1,26 @@
+[
+  {
+    "name": "somen kumar",
+    "age": 30,
+    "first_name": "somen",
+    "last_name": "kumar"
+  },
+  {
+    "name": "Priyanka",
+    "age": 22,
+    "first_name": "Priyanka",
+    "last_name": "Mandal"
+  },
+  {
+    "name": "Manoj",
+    "age": 23,
+    "first_name": "Manoj",
+    "last_name": "abc"
+  },
+  {
+    "name": "Nutan",
+    "age": 24,
+    "first_name": "Nutan",
+    "last_name": "Devi"
+  }
+]
